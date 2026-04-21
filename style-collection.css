@@ -1,0 +1,271 @@
+body {
+    margin: 0px;
+}
+
+
+.container-main {
+    background-color: white;
+    width: 100%;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+
+.optionMenu {
+    display: flex;
+    gap: 15px;
+    list-style-type: none;
+    padding: 0px;
+    font-style: italic;
+    font-weight: bold;
+    margin: 0px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+}
+
+.acerca-nosotros {
+    color: black;
+    text-decoration: none;
+}
+
+.title-page {
+    margin: 0px;
+}
+
+.subMenu {
+    background-color: #DCDBDB;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+
+.subMenu a {
+    text-decoration: none;
+    color: black;
+}
+
+.content-rowOne {
+    width: 100%;
+    display: flex;
+    height: 500px;
+    justify-content: center;
+}
+
+.oferta {
+    width: 50%;
+    height: 300px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.content-rowTwo {
+    margin-top: 10px;
+}
+
+.rowTwo-text h1,
+a {
+    color: black;
+    text-decoration: none;
+    margin: 5px;
+}
+
+.rowTwo-carrusel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 1%;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    width: 24%;
+}
+
+.contenedor-img {
+    width: 100%;
+}
+
+.imagenes {
+    width: 100%;
+    position: relative;
+}
+
+.imagenes img {
+    width: 100%;
+}
+
+.dato-img {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    
+    align-items: center;
+    background-color: white;
+    /*height: 64px;*/
+     max-height: 0;
+      opacity: 0;
+      position: absolute;
+      transition: max-height 0.4s ease, opacity 0.4s ease;
+      /* Suaviza la aparición */
+      margin-top: 10px;
+    bottom: 0px;
+    left: 0px;
+
+}
+
+.tarjeta:hover .dato-img {
+     /* Muestra la descripción al pasar el ratón sobre la tarjeta */
+      max-height: 100px;
+      /* O un valor que contenga tu texto */
+      opacity: 1;
+}
+
+.dato-img a:hover {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    padding: 3px;
+}
+.dato-img ul {
+    list-style-type: none;
+    display: flex;
+    margin: 10px 0px;
+    padding: 0px;
+}
+
+.tarjeta h4,
+p {
+    margin: 3px;
+    padding-left: 7px;
+}
+
+/* ===================== RESPONSIVE ===================== */
+
+/* Tablet: 768px - 1024px */
+@media (max-width: 1024px) {
+    .tarjeta {
+        width: 31%;
+    }
+
+    .rowTwo-carrusel {
+        gap: 20px 2%;
+    }
+}
+
+/* Mobile grande: 480px - 768px */
+@media (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+        gap: 5px;
+    }
+
+    .optionMenu {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .title-page {
+        font-size: 22px;
+    }
+
+    .subMenu {
+        height: auto;
+        padding: 10px 15px;
+        flex-wrap: wrap;
+    }
+
+    .subMenu .optionMenu {
+        flex-wrap: wrap;
+        gap: 8px;
+        font-size: 13px;
+    }
+
+    .content-rowTwo {
+        margin-top: 10px;
+        padding: 0 10px;
+    }
+
+    .rowTwo-text h1 {
+        font-size: 22px;
+    }
+
+    .rowTwo-carrusel {
+        gap: 15px 2%;
+    }
+
+    .tarjeta {
+        width: 48%;
+    }
+}
+
+/* Mobile pequeño: hasta 480px */
+@media (max-width: 480px) {
+    .menu {
+        padding: 8px;
+    }
+
+    .optionMenu {
+        font-size: 12px;
+        gap: 6px;
+    }
+
+    .title-page {
+        font-size: 18px;
+    }
+
+    .subMenu .optionMenu {
+        font-size: 12px;
+        gap: 6px;
+    }
+
+    .rowTwo-text h1 {
+        font-size: 18px;
+    }
+
+    .tarjeta {
+        width: 100%;
+    }
+
+    .rowTwo-carrusel {
+        gap: 20px 0;
+    }
+
+    .dato-img p {
+        font-size: 12px;
+    }
+
+    .dato-img ul {
+        font-size: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px;
+    }
+}
+
+/*
+.tarjeta {
+    width: 24%;
+}
+
+.contenedor-img {
+    height: 438px;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 438px;
+}
+
+
+    */
